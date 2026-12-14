@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BPVP Kendari — Microsite Resmi</title>
+<meta name="description" content="Microsite resmi Balai Pelatihan Vokasi dan Produktivitas (BPVP) Kendari — Ditjen Binalavotas, Kementerian Ketenagakerjaan R.I. Info pelatihan, katalog, SIAPkerja, loker, dan layanan resmi.">
+<meta property="og:title" content="BPVP Kendari — Microsite Resmi">
+<meta property="og:description" content="Info pelatihan vokasi, katalog pelatihan, panduan SIAPkerja, info lowongan kerja, dan layanan resmi BPVP Kendari.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://iceblessedtea.github.io/sidbpvpshorttesting/">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23163A70'/%3E%3Ctext x='32' y='39' text-anchor='middle' font-family='Arial,sans-serif' font-size='18' font-weight='800' fill='%23FFFFFF'%3EBPVP%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap">
+<style>
+:root{--bg:#FFFFFF;--card:#163A70;--navy:#163A70;--amber:#F4B400;--ink:#163A70;--muted:#3E5A85;--line:#E5EAF2;--warn:#EA580C;color-scheme:light only;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Arial,sans-serif}
+main{max-width:480px;margin:0 auto;padding:32px 20px 40px;display:flex;flex-direction:column;gap:24px}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.head{text-align:center;display:flex;flex-direction:column;align-items:center;gap:8px}
+.logo{position:relative;width:96px;height:96px;border-radius:50%;background:#163A70;color:#fff;border:1px solid #163A70;display:grid;place-items:center;font-weight:800;font-size:20px;box-shadow:0 6px 20px rgba(22,58,112,.25)}
+.badge{position:absolute;right:2px;bottom:2px;width:26px;height:26px;border-radius:50%;background:#1D9BF0;border:3px solid var(--bg);display:grid;place-items:center}
+h1{margin:6px 0 0;font-size:26px;font-weight:800}
+.aff{margin:0;font-size:13px;line-height:19px;color:var(--muted);max-width:340px}
+.contact{list-style:none;margin:8px 0 0;padding:14px 16px;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:0 2px 10px rgba(15,23,42,.06);display:flex;flex-direction:column;gap:8px;text-align:left;width:100%;font-size:13px;color:#fff}
+.contact li{display:flex;gap:10px;align-items:flex-start;line-height:1.45}
+.contact a{transition:color .2s}
+.contact a:hover{color:var(--amber)}
+svg{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.contact svg{color:var(--amber);margin-top:2px}
+.soc{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+.soc a{width:44px;height:44px;border-radius:50%;background:#163A70;color:#fff;border:1px solid #163A70;display:grid;place-items:center;font-weight:800;font-size:14px;transition:.2s}
+.soc a:hover{background:var(--amber);color:var(--ink);border-color:var(--amber);transform:translateY(-3px)}
+.soc svg{width:18px;height:18px}
+h2{margin:0;font-size:18px;font-weight:800}
+.post{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 2px 12px rgba(15,23,42,.08)}
+.ph{display:flex;align-items:center;gap:10px;padding:12px 14px;font-size:13px;font-weight:700;color:#fff}
+.ph .av{width:32px;height:32px;border-radius:50%;background:#fff;color:#163A70;border:0;display:grid;place-items:center;font-size:10px;font-weight:800}
+.ph a{margin-left:auto;background:#fff;color:#163A70;border:0;padding:6px 12px;border-radius:9999px;font-size:12px;transition:background .2s}
+.ph a:hover{background:var(--amber);color:#0F172A}
+.poster{aspect-ratio:4/5;background:linear-gradient(160deg,#1E4A8C,#163A70 60%,#0F2B55);color:#fff;display:flex;flex-direction:column;justify-content:flex-end;padding:22px;gap:6px}
+.poster b{font-size:24px;line-height:30px}
+.more{display:block;padding:12px 14px;font-size:13px;font-weight:700;color:#fff;border-top:1px solid rgba(255,255,255,.18);transition:color .2s}
+.more:hover{color:var(--amber)}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:54px;padding:12px 18px;border-radius:14px;background:#163A70;color:#fff;border:1px solid #163A70;font-weight:700;font-size:15px;line-height:1.35;text-align:center;box-shadow:0 2px 10px rgba(22,58,112,.06);width:100%;font-family:inherit;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 10px 22px rgba(22,58,112,.14);border-color:#163A70}
+.cta{background:var(--amber);color:#0F172A;font-weight:800;border-color:var(--amber)}
+.cta:hover{border-color:var(--amber)}
+.cat{display:flex;flex-direction:column;gap:10px}
+.sep{display:flex;align-items:center;gap:12px;font-size:12px;font-weight:800;letter-spacing:.16em;color:var(--navy);text-align:center}
+.sep::before,.sep::after{content:"";flex:1;height:1px;background:var(--line)}
+.acc{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.acc.open{max-height:260px}
+.map{margin-top:10px;padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--card);box-shadow:0 2px 10px rgba(15,23,42,.06);font-size:13px;line-height:1.5;color:#fff;display:flex;flex-direction:column;gap:10px}
+.map a{color:var(--amber);font-weight:700}
+.car{position:relative;border:1px solid var(--line);border-radius:18px;overflow:hidden;aspect-ratio:16/10}
+.track{display:flex;height:100%;transition:transform .45s ease}
+.slide{flex:0 0 100%;display:flex;align-items:flex-end;padding:18px;color:#fff;font-weight:700}
+.arr{position:absolute;top:50%;transform:translateY(-50%);width:38px;height:38px;border-radius:50%;background:#fff;color:#163A70;border:0;font-size:18px;cursor:pointer}
+.prev{left:10px}.next{right:10px}
+.dots{position:absolute;bottom:10px;right:14px;display:flex;gap:6px}
+.dots button{width:8px;height:8px;border-radius:9999px;border:0;background:rgba(255,255,255,.45);padding:0;cursor:pointer;transition:.2s}
+.dots button.on{width:20px;background:#fff}
+.foot{margin:0;font-size:12px;line-height:18px;color:var(--warn);text-align:center;font-style:italic}
+</style>
+</head>
+<body>
+<main>
+<header class="head">
+<div class="logo">BPVP<span class="badge" aria-label="Akun resmi terverifikasi"><svg viewBox="0 0 24 24" style="width:13px;height:13px;color:#fff;stroke-width:3.5"><path d="M5 12l5 5 9-10"/></svg></span></div>
+<h1>BPVP Kendari</h1>
+<p class="aff">Ditjen Pembinaan Pelatihan Vokasi dan Produktivitas – Kementerian Ketenagakerjaan R.I.</p>
+<ul class="contact">
+<li><svg viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg><a href="https://wa.me/6282224187750" target="_blank" rel="noopener noreferrer">WhatsApp / Admin: 0822-2418-7750</a></li>
+<li><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><a href="mailto:bpvpkendari@kemnaker.go.id">bpvpkendari@kemnaker.go.id</a></li>
+<li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><a href="https://bpvpkendari.kemnaker.go.id/" target="_blank" rel="noopener noreferrer">bpvpkendari.kemnaker.go.id</a></li>
+<li><svg viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><a href="https://www.google.com/maps/search/BPVPKENDARI/@-4.0177764,122.4988513,16z" target="_blank" rel="noopener noreferrer">Jl. D.I. Panjaitan No. 226, Anawai, Kec. Wua-Wua, Kota Kendari, Sulawesi Tenggara 93117</a></li>
+</ul>
+</header>
+
+<nav class="soc" aria-label="Media sosial dan kontak resmi">
+<a href="https://www.instagram.com/bpvpkendari_official" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram @bpvpkendari_official"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".5"/></svg></a>
+<a href="https://www.tiktok.com/@bpvpkendari_official" target="_blank" rel="noopener noreferrer" aria-label="TikTok" title="TikTok @bpvpkendari_official"><svg viewBox="0 0 24 24"><path d="M9 18a3 3 0 1 1-3-3M9 18V3c1 2.5 3 4 6 4"/></svg></a>
+<a href="https://youtube.com/@bpvpkendari_official" target="_blank" rel="noopener noreferrer" aria-label="YouTube" title="YouTube @bpvpkendari_official"><svg viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5"/><path d="M10 9.5l5 2.5-5 2.5z" fill="currentColor" stroke="none"/></svg></a>
+<a href="https://bpvpkendari.kemnaker.go.id/" target="_blank" rel="noopener noreferrer" aria-label="Website resmi" title="Website Resmi BPVP Kendari"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></a>
+<a href="https://wa.me/6282224187750" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Chat Admin" title="WhatsApp Chat Admin"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg></a>
+<a href="https://whatsapp.com/channel/0029VbCnrZq9MF958MxHPb3M" target="_blank" rel="noopener noreferrer" aria-label="Saluran WhatsApp BPVP Kendari" title="WhatsApp Channel BPVP Kendari"><svg viewBox="0 0 24 24"><path d="M3 11v2a1 1 0 0 0 1 1h2l5 4V6L6 10H4a1 1 0 0 0-1 1z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 6a8.5 8.5 0 0 1 0 12"/></svg></a>
+<a href="https://chat.whatsapp.com/KhDn09qrQOnF9hSRBNAtYg" target="_blank" rel="noopener noreferrer" aria-label="Grup WhatsApp BPVP Kendari" title="Grup WhatsApp BPVP Kendari"><svg viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></a>
+</nav>
+
+<section class="cat">
+<h2>✨ Info Pelatihan &amp; Kegiatan Terbaru</h2>
+<div class="post">
+<div class="ph"><span class="av">BPVP</span>bpvpkendari_official<a href="https://www.instagram.com/bpvpkendari_official" target="_blank" rel="noopener noreferrer">Lihat profil</a></div>
+<div class="poster"><span style="font-size:12px;letter-spacing:.12em;font-weight:700">PENGUMUMAN RESMI</span><b>Pendaftaran Pelatihan Berbasis Kompetensi Dibuka!</b><span style="font-size:13px">Pantau jadwal pembukaan, syarat pendaftaran, dan pengumuman resmi melalui Instagram BPVP Kendari.</span></div>
+<a class="more" href="https://www.instagram.com/bpvpkendari_official" target="_blank" rel="noopener noreferrer">Lihat lainnya di Instagram →</a>
+</div>
+<a class="btn cta" href="https://www.instagram.com/bpvpkendari_official" target="_blank" rel="noopener noreferrer">🚀 Cek Pengumuman Peserta Pelatihan Terbaru</a>
+<a class="btn" href="https://drive.google.com/file/d/19wzaLHTk2tZBEajBRmBdzctDw1ZbmYPy/view" target="_blank" rel="noopener noreferrer">📚 Katalog Pelatihan BPVP Kendari</a>
+</section>
+
+<section class="cat"><div class="sep">INFO LOKER &amp; MAGANG</div>
+<a class="btn" href="https://whatsapp.com/channel/0029VbCTh0fCXC3Eu7kIH80w" target="_blank" rel="noopener noreferrer">💼 Info Lowongan Pekerjaan &amp; Karier (WA Channel)</a>
+<a class="btn" href="https://bpvpkendari.kemnaker.go.id/ojtrek" target="_blank" rel="noopener noreferrer">📋 OJTrack (Presensi OJT)</a></section>
+
+<section class="cat"><div class="sep">ALUR IKUT PELATIHAN &amp; SIAPKERJA</div>
+<a class="btn" href="https://drive.google.com/file/d/1-5Dx-kNqMlUUwsyIjdFBcBS2Dlrh9yPu/view" target="_blank" rel="noopener noreferrer">📖 Panduan Lengkap Pendaftaran Akun SIAPkerja</a>
+<a class="btn" href="https://drive.google.com/file/d/1gdgPIQtFBdcXl_Kdr8t13U88d-5b5v5I/view" target="_blank" rel="noopener noreferrer">🎬 Video Tutorial Pengisian Asesmen SIAPkerja</a>
+<a class="btn" href="https://drive.google.com/file/d/1SGhUSG_DEoayKPaZzdZhykV4NFN-G0Sb/view" target="_blank" rel="noopener noreferrer">📝 Tutorial Pengisian Survey Kesiapan Kerja</a>
+<a class="btn" href="https://chat.whatsapp.com/DUqWXhSrIT4GELsLNGBrHU" target="_blank" rel="noopener noreferrer">👥 Grup WA Calon Peserta Pelatihan</a>
+<a class="btn" href="https://wa.me/6282224187750" target="_blank" rel="noopener noreferrer">💬 Info Pelatihan &amp; Konsultasi Admin</a></section>
+
+<section class="cat"><div class="sep">SURVEY &amp; LAYANAN</div>
+<a class="btn" href="https://forms.gle/xgY8ToLcWxD3J3UPA" target="_blank" rel="noopener noreferrer">⭐ Survey Kepuasan Pelayanan 2026</a></section>
+
+<section class="cat"><div class="sep">LOKASI KAMPUS</div>
+<button class="btn" id="accBtn" type="button" aria-expanded="false" aria-controls="acc">📍 Cek Lokasi BPVP Kendari <span id="chev">▾</span></button>
+<div class="acc" id="acc"><div class="map"><span>Jl. D.I. Panjaitan No. 226, Anawai, Kec. Wua-Wua, Kota Kendari, Sulawesi Tenggara 93117</span><a href="https://www.google.com/maps/search/BPVPKENDARI/@-4.0177764,122.4988513,16z" target="_blank" rel="noopener noreferrer">Buka di Google Maps →</a></div></div></section>
+
+<section class="car" aria-label="Galeri foto">
+<div class="track" id="track">
+<div class="slide" style="background:linear-gradient(135deg,#163A70,#2A5BA8)">Foto udara kampus BPVP Kendari</div>
+<div class="slide" style="background:linear-gradient(135deg,#0F2B55,#163A70)">Workshop las &amp; otomotif</div>
+<div class="slide" style="background:linear-gradient(135deg,#1E4A8C,#0F2B55)">Pelatihan vokasi &amp; barista</div>
+</div>
+<button class="arr prev" type="button" aria-label="Sebelumnya">‹</button><button class="arr next" type="button" aria-label="Berikutnya">›</button>
+<div class="dots" id="dots"></div>
+</section>
+
+<p class="foot">*Seluruh proses seleksi masuk pelatihan gratis &amp; diinformasikan resmi melalui media sosial BPVP Kendari. Pantau terus update terbaru kami!</p>
+</main>
+<script>
+const b=document.getElementById('accBtn'),a=document.getElementById('acc'),c=document.getElementById('chev');
+b.onclick=()=>{const o=a.classList.toggle('open');b.setAttribute('aria-expanded',o);c.textContent=o?'▴':'▾'};
+const t=document.getElementById('track'),n=t.children.length,d=document.getElementById('dots');let i=0;
+for(let k=0;k<n;k++){const x=document.createElement('button');x.type='button';x.setAttribute('aria-label','Foto '+(k+1));x.onclick=()=>go(k);d.appendChild(x)}
+function go(k){i=(k+n)%n;t.style.transform=`translateX(-${i*100}%)`;[...d.children].forEach((x,j)=>x.classList.toggle('on',j===i))}
+document.querySelector('.prev').onclick=()=>go(i-1);document.querySelector('.next').onclick=()=>go(i+1);
+let sx=0;t.addEventListener('touchstart',e=>sx=e.touches[0].clientX,{passive:true});
+t.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)go(i+(dx<0?1:-1))});
+go(0);
+</script>
+</body>
+</html>
